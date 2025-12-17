@@ -1,0 +1,8 @@
+{% extends "base.html" %}
+
+{% block content %}
+  <h2>Visit Counter</h2>
+  <p>
+    You have visited this page {{ visits }} time{% if visits != 1 %}s{% endif %} this session.
+  </p>
+{% endblock %}
